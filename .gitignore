@@ -1,0 +1,8 @@
+# Compiled files
+*.o
+fs
+
+# Editor and OS files
+.vscode/
+.DS_Store
+*.swp
